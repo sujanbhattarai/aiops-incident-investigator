@@ -1,0 +1,282 @@
+[
+    {
+        "timestamp": "2026-12-29T16:47:50.920049+00:00",
+        "service": "inventory-service",
+        "incident": "Service Unavailable",
+        "severity": "WARNING",
+        "status": "OPEN",
+        "metrics": {
+            "cpu_percent": 50,
+            "memory_percent": 46,
+            "latency_ms": 55,
+            "error_rate_percent": 100
+        },
+        "log": "No healthy upstream endpoints"
+    },
+    {
+        "timestamp": "2026-12-29T16:47:50.920573+00:00",
+        "service": "inventory-service",
+        "incident": "Service Unavailable",
+        "severity": "WARNING",
+        "status": "OPEN",
+        "metrics": {
+            "cpu_percent": 24,
+            "memory_percent": 49,
+            "latency_ms": 144,
+            "error_rate_percent": 100
+        },
+        "log": "No healthy upstream endpoints"
+    },
+    {
+        "timestamp": "2026-12-29T16:47:50.920576+00:00",
+        "service": "orders-api",
+        "incident": "High CPU Usage",
+        "severity": "CRITICAL",
+        "status": "OPEN",
+        "metrics": {
+            "cpu_percent": 97,
+            "memory_percent": 31,
+            "latency_ms": 242,
+            "error_rate_percent": 0.43
+        },
+        "log": "CPU utilization exceeded threshold"
+    },
+    {
+        "timestamp": "2026-12-29T16:47:50.920578+00:00",
+        "service": "payment-api",
+        "incident": "Database Connection Failure",
+        "severity": "CRITICAL",
+        "status": "OPEN",
+        "metrics": {
+            "cpu_percent": 55,
+            "memory_percent": 54,
+            "latency_ms": 2390,
+            "error_rate_percent": 0.15
+        },
+        "log": "Database connection pool exhausted"
+    },
+    {
+        "timestamp": "2026-12-29T16:47:50.920580+00:00",
+        "service": "payment-api",
+        "incident": "Memory Exhaustion",
+        "severity": "WARNING",
+        "status": "OPEN",
+        "metrics": {
+            "cpu_percent": 44,
+            "memory_percent": 95,
+            "latency_ms": 56,
+            "error_rate_percent": 0.39
+        },
+        "log": "OutOfMemoryError detected"
+    },
+    {
+        "timestamp": "2026-12-29T16:47:50.920582+00:00",
+        "service": "orders-api",
+        "incident": "Service Unavailable",
+        "severity": "WARNING",
+        "status": "OPEN",
+        "metrics": {
+            "cpu_percent": 57,
+            "memory_percent": 45,
+            "latency_ms": 213,
+            "error_rate_percent": 100
+        },
+        "log": "No healthy upstream endpoints"
+    },
+    {
+        "timestamp": "2026-12-29T16:47:50.920584+00:00",
+        "service": "orders-api",
+        "incident": "HTTP 500 Error",
+        "severity": "CRITICAL",
+        "status": "OPEN",
+        "metrics": {
+            "cpu_percent": 27,
+            "memory_percent": 36,
+            "latency_ms": 250,
+            "error_rate_percent": 17
+        },
+        "log": "Unhandled application exception"
+    },
+    {
+        "timestamp": "2026-12-29T16:47:50.920586+00:00",
+        "service": "orders-api",
+        "incident": "HTTP 500 Error",
+        "severity": "CRITICAL",
+        "status": "OPEN",
+        "metrics": {
+            "cpu_percent": 36,
+            "memory_percent": 34,
+            "latency_ms": 175,
+            "error_rate_percent": 10
+        },
+        "log": "Unhandled application exception"
+    },
+    {
+        "timestamp": "2026-12-29T16:47:50.920588+00:00",
+        "service": "auth-service",
+        "incident": "High CPU Usage",
+        "severity": "CRITICAL",
+        "status": "OPEN",
+        "metrics": {
+            "cpu_percent": 90,
+            "memory_percent": 34,
+            "latency_ms": 206,
+            "error_rate_percent": 0.38
+        },
+        "log": "CPU utilization exceeded threshold"
+    },
+    {
+        "timestamp": "2026-12-29T16:47:50.920590+00:00",
+        "service": "payment-api",
+        "incident": "Service Unavailable",
+        "severity": "WARNING",
+        "status": "OPEN",
+        "metrics": {
+            "cpu_percent": 28,
+            "memory_percent": 58,
+            "latency_ms": 62,
+            "error_rate_percent": 100
+        },
+        "log": "No healthy upstream endpoints"
+    },
+    {
+        "timestamp": "2026-12-29T16:47:50.920591+00:00",
+        "service": "auth-service",
+        "incident": "Service Unavailable",
+        "severity": "CRITICAL",
+        "status": "OPEN",
+        "metrics": {
+            "cpu_percent": 49,
+            "memory_percent": 61,
+            "latency_ms": 216,
+            "error_rate_percent": 100
+        },
+        "log": "No healthy upstream endpoints"
+    },
+    {
+        "timestamp": "2026-12-29T16:47:50.920593+00:00",
+        "service": "orders-api",
+        "incident": "Database Connection Failure",
+        "severity": "WARNING",
+        "status": "OPEN",
+        "metrics": {
+            "cpu_percent": 55,
+            "memory_percent": 41,
+            "latency_ms": 4979,
+            "error_rate_percent": 0.4
+        },
+        "log": "Database connection pool exhausted"
+    },
+    {
+        "timestamp": "2026-12-29T16:47:50.920595+00:00",
+        "service": "orders-api",
+        "incident": "High API Latency",
+        "severity": "WARNING",
+        "status": "OPEN",
+        "metrics": {
+            "cpu_percent": 28,
+            "memory_percent": 59,
+            "latency_ms": 2061,
+            "error_rate_percent": 0.47
+        },
+        "log": "Downstream request timeout"
+    },
+    {
+        "timestamp": "2026-12-29T16:47:50.920597+00:00",
+        "service": "inventory-service",
+        "incident": "Memory Exhaustion",
+        "severity": "CRITICAL",
+        "status": "OPEN",
+        "metrics": {
+            "cpu_percent": 41,
+            "memory_percent": 95,
+            "latency_ms": 71,
+            "error_rate_percent": 0.33
+        },
+        "log": "OutOfMemoryError detected"
+    },
+    {
+        "timestamp": "2026-12-29T16:47:50.920599+00:00",
+        "service": "orders-api",
+        "incident": "High CPU Usage",
+        "severity": "WARNING",
+        "status": "OPEN",
+        "metrics": {
+            "cpu_percent": 93,
+            "memory_percent": 60,
+            "latency_ms": 73,
+            "error_rate_percent": 0.91
+        },
+        "log": "CPU utilization exceeded threshold"
+    },
+    {
+        "timestamp": "2026-12-29T16:47:50.920600+00:00",
+        "service": "payment-api",
+        "incident": "High CPU Usage",
+        "severity": "CRITICAL",
+        "status": "OPEN",
+        "metrics": {
+            "cpu_percent": 92,
+            "memory_percent": 31,
+            "latency_ms": 124,
+            "error_rate_percent": 0.86
+        },
+        "log": "CPU utilization exceeded threshold"
+    },
+    {
+        "timestamp": "2026-12-29T16:47:50.920602+00:00",
+        "service": "payment-api",
+        "incident": "Memory Exhaustion",
+        "severity": "CRITICAL",
+        "status": "OPEN",
+        "metrics": {
+            "cpu_percent": 27,
+            "memory_percent": 99,
+            "latency_ms": 66,
+            "error_rate_percent": 0.01
+        },
+        "log": "OutOfMemoryError detected"
+    },
+    {
+        "timestamp": "2026-12-29T16:47:50.920604+00:00",
+        "service": "inventory-service",
+        "incident": "High CPU Usage",
+        "severity": "WARNING",
+        "status": "OPEN",
+        "metrics": {
+            "cpu_percent": 94,
+            "memory_percent": 51,
+            "latency_ms": 132,
+            "error_rate_percent": 0.45
+        },
+        "log": "CPU utilization exceeded threshold"
+    },
+    {
+        "timestamp": "2026-12-29T16:47:50.920605+00:00",
+        "service": "auth-service",
+        "incident": "High API Latency",
+        "severity": "CRITICAL",
+        "status": "OPEN",
+        "metrics": {
+            "cpu_percent": 60,
+            "memory_percent": 35,
+            "latency_ms": 1129,
+            "error_rate_percent": 0.23
+        },
+        "log": "Downstream request timeout"
+    },
+    {
+        "timestamp": "2026-12-29T16:47:50.920607+00:00",
+        "service": "orders-api",
+        "incident": "Database Connection Failure",
+        "severity": "WARNING",
+        "status": "OPEN",
+        "metrics": {
+            "cpu_percent": 54,
+            "memory_percent": 37,
+            "latency_ms": 3223,
+            "error_rate_percent": 0.22
+        },
+        "log": "Database connection pool exhausted"
+    }
+]
